@@ -1,14 +1,3 @@
-# Affinity
-
-## Table of Contents:
-* [Limits, Values and other](https://github.com/JeannotM/DynamicDifficulty##limits-values-and-other-1)
-* [points-per-minute](https://github.com/JeannotM/DynamicDifficulty#points-per-minute-1)
-* [block-mined](https://github.com/JeannotM/DynamicDifficulty#block-mined-1)
-* [affinity-per-heart-loss](https://github.com/JeannotM/DynamicDifficulty#affinity-per-heart-loss-1)
-* [pvp-kill](https://github.com/JeannotM/DynamicDifficulty#pvp-kill-1)
-* [pve-kill](https://github.com/JeannotM/DynamicDifficulty#pve-kill-1)
-* [death](https://github.com/JeannotM/DynamicDifficulty#death-1)
-
 ### Limits, Values and other
 All values that require a number (not percentage) can have any size you want, this is to allow players to customize it as much as java allows.
 (I would not go this high since it may crash the app, but it's possible in some cases)
