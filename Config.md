@@ -1,4 +1,6 @@
 ### Limits, Values and other
+If you're not planning to change any config, it's recommended to put the difficulty on hard as the default config was configured based on that.
+
 All values that require a number (not percentages though) can have any size you want, this is to allow players to customize it as much as java allows.
 (I would not go this high since it may crash the app, but it's possible in some cases)
 
