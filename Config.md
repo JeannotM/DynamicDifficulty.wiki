@@ -233,7 +233,117 @@ default: list
 how much damage reduction/increased per armor set worn (full diamond on Hard = 100 + (4 x 4)). Settings include [nothing, leather, golden, chainmail, iron, turtle, elytra, diamond and netherite]
 
 ### mobs-ignore-player
-default: list
+default: list https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html
 
 these mobs will ignore the players unless they're provoked
 
+## custom-mob-items-spawn-chance
+### override-default-limits
+default: false
+
+Will allow higher levels than Minecraft's defaults. (E.g. Unbreaking 7 can happen if max-level is higher or equals 7)
+### override-enchant-conflicts
+default: false 
+
+Allows conflicting enchants to occur on a single armor (E.g. Protection & Fire Protection)
+
+### includes-mobs
+default: list https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html
+
+Mobs that will change when they're chosen for the difficulty. Is only really supported on humanoid entities. You could add mobs like Creepers, but you probably won't be able to see the armor.
+
+### weapons-include
+default: list https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+
+Weapons that will be given to the mobs, may not work on non-humanoid entities
+
+### armor-set-weight
+default: list armor types [leather, golden, chainmail, iron, diamond, netherite]
+
+The weight/chance an armor has to be given to a mob. Higher values means that it's more likely to be given to a mob.
+
+### helmet-enchants-include
+default: list https://www.digminecraft.com/lists/enchantment_list_pc.php (make sure to use the items with the __ beneath the names)
+
+Enchants that have a chance of being added to the helmet
+
+### chestplate-enchants-include
+default: list https://www.digminecraft.com/lists/enchantment_list_pc.php (make sure to use the items with the __ beneath the names)
+
+Enchants that have a chance of being added to the chestplate
+
+### leggings-enchants-include
+default: list https://www.digminecraft.com/lists/enchantment_list_pc.php (make sure to use the items with the __ beneath the names)
+
+Enchants that have a chance of being added to the leggings
+
+### boots-enchants-include
+default: list https://www.digminecraft.com/lists/enchantment_list_pc.php (make sure to use the items with the __ beneath the names)
+
+Enchants that have a chance of being added to the boots
+
+### weapon-enchants-include
+default: list https://www.digminecraft.com/lists/enchantment_list_pc.php (make sure to use the items with the __ beneath the names)
+
+Enchants that have a chance of being added to the weapon
+
+### bow-enchants-include
+default: list https://www.digminecraft.com/lists/enchantment_list_pc.php (make sure to use the items with the __ beneath the names)
+
+Enchants that have a chance of being added to the bow
+
+### difficulties
+#### max-enchants
+default: number
+
+maximum enchants allowed on an item
+
+#### max-level
+default: number
+
+maximum level for enchants
+
+#### chance-to-have-armor
+default: percentage
+
+chance for a mob to spawn with armor
+
+#### chance-to-enchant-a-piece
+default: percentage, number 
+
+chance for a piece of armor to be enchanted
+
+#### armor-drop-chance
+default: percentage
+
+chance for the armor to drop if a mob with armor is killed
+
+#### weapon-drop-chance
+default: percentage
+
+chance for the weapon to drop if a mob with a weapon is killed
+
+#### weapon-chance
+default: percentage
+
+chance for a mob to have a weapon if they get armor
+
+#### helmet-chance
+default: percentage
+
+chance for a mob to have a helmet if they get armor
+
+#### chest-chance
+default: percentage
+
+chance for a mob to have a chestplate if they get armor
+
+#### leggings-chance
+default: percentage
+
+chance for a mob to have leggings if they get armor
+
+#### boots-chance
+default: percentage
+
+chance for a mob to have boots if they get armor
