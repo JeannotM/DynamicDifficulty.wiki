@@ -80,19 +80,42 @@ All mobs listed here will give Affinity points when killed, you can add custom v
 ### blocks
 default: list https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
 
-All blocks listed will give Affinity points when mined, you can add custom values by typing `<material>: <number>`, will use [block-mined](https://github.com/JeannotM/DynamicDifficulty#block-mined-1) if no custom value is given
+All blocks listed will give Affinity points when mined, you can add custom values by typing `<material>: <number>`, will use [block-mined](#block-mined) if no custom value is given
 - ANCIENT_DEBRIS: 4
 - DIAMOND_ORE
 
-### silk-touch-allowed
+### toggle settings
+#### silk-touch-allowed
 default: false
 
 Whether players can gain points by mining blocks when they have the silk touch enchant on their tool
 
-### prevent-affinity-loss-on-suicide
+#### prevent-affinity-loss-on-suicide
 default: true
 
 Whether players lose points if they do something that is considered as suicide.
+
+#### no-changes-to-spawned-mobs
+default: false
+
+Whether Mobs spawned by spawn eggs and spawners are influenced by Dynamic Difficulty or not
+
+#### randomize
+default: false
+
+Whether it will randomly choose values from each difficulty. (e.g.) you may do 3 hearts damage the first hit and the second hit may do 1.5 based on the difficulty chosen
+
+#### advanced
+Advanced features may need more configuring or may decrease performance
+##### custom-mob-items-spawn-chance
+default: false
+
+You're able to change the armor mobs spawn with if this is enabled. You can configure that in the [custom-mob-items-spawn-chance](#custom-mob-items-spawn-chance) section
+
+##### exact-percentage
+default: true
+
+if enabled, will calculate the exact value between 2 difficulties. E.g. easy (0 Affinity required) has 60% chance to hunger, normal has 80% (400 Affinity required). If the user has 200 Affinity and exact-percentage is enabled, the user has a 70% chance to hunger
 
 ### plugin-support
 #### allow-papi
@@ -104,8 +127,3 @@ Whether to allowe papi implementation or not
 default: true
 
 Whether you want to use a custom prefix (allows custom color formatting) in each difficulty or just their standard name (doesn't allow custom color formatting)
-
-#### no-changes-to-spawned-mobs
-default: false
-
-Whether Mobs spawned by spawn eggs and spawners are influenced by Dynamic Difficulty or not
