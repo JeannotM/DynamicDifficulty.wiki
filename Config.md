@@ -129,3 +129,111 @@ Whether to allowe papi implementation or not
 default: true
 
 Whether you want to use a custom prefix (allows custom color formatting) in each difficulty or just their standard name (doesn't allow custom color formatting)
+
+### unload-leaving-player
+default: false
+
+Removes a few issues with not being able to find certain players. Enabling it will improve ram a few kb's, but may cause some problems that were stated earlier.
+
+## saving-data
+### type
+default: file
+
+Determines what sort of database you'd like to use, if you want to change database you'll have to restart the server. Restarting only the plugin may break it, but you could try at your own discretion.
+
+The port, host, username, password and database field are only needed if you plan on using a database (not for none and file)
+####  port: 3306
+####  host: localhost
+####  username: root
+####  password:
+####  database: dynamicdifficulty
+
+## disabled-words
+default: list
+
+add any world you want, you don't need Multiverse for it to work.
+
+## disabled-mobs
+default: list https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html
+
+add any mob here you don't want to be changed by the plugin. This includes Affinity Points, damage received and done and all other changes
+
+## difficulty-modifiers
+### type
+default: player
+
+Only player is available as of this moment, this determines if the Affinity is calculated based on the player, biome, world or radius.
+
+Multiplies the default value by these in every difficulty (100% * 1.5 = 150%)
+### damage-done-by-mobs-multiplier
+default: 1.0
+### damage-done-on-mobs-multiplier
+default: 1.0
+### double-loot-chance-multiplier
+default: 1.0
+### experience-multiplier
+default: 1.0
+
+## difficulty
+### affinity-required
+default: number
+
+At What affinity this difficulty starts working
+### damage-done-by-mobs
+default: percentage
+
+How much damage mobs do to you
+### damage-done-on-mobs
+default: percentage
+
+How much damage you do on mobs
+### hunger-drain-chance
+default: percentage
+
+Chance that the hunger of a player will drain
+### damage-done-by-ranged-mobs
+default: percentage
+
+How much damage projectiles do
+### double-durability-damage-chance
+default: percentage
+
+Chance to take double damage on item durability
+### experience-multiplier
+default: percentage
+
+Experience Multiplier
+### double-loot-chance
+default: percentage
+
+Chance to double the loot dropped when a mob is killed
+### allow-pvp
+default: bool
+
+Whether the player can attack or be attacked by other players
+### keep-inventory
+default: bool
+
+Whether the player keeps everything on death or not
+### effects-when-attacked
+default: bool
+
+Whether you get poison/wither etc from mob attacks (not including splash potions), works only on normal/hard world difficulty
+### prefix
+default: text
+
+prefix to return if PlaceholderAPI is enabled
+### commands-not-allowed-on-difficulty
+default: list
+
+What commands aren't allowed to be run by players on certain difficulties, spaces not recommended
+### extra-damage-for-certain-armor-types
+default: list
+
+how much damage reduction/increased per armor set worn (full diamond on Hard = 100 + (4 x 4)). Settings include [nothing, leather, golden, chainmail, iron, turtle, elytra, diamond and netherite]
+
+### mobs-ignore-player
+default: list
+
+these mobs will ignore the players unless they're provoked
+
