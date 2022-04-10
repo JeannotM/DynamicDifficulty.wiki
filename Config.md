@@ -262,6 +262,11 @@ default: list armor types [leather, golden, chainmail, iron, diamond, netherite]
 
 The weight/chance an armor has to be given to a mob. Higher values means that it's more likely to be given to a mob.
 
+### xxx-enchants-include
+make sure to use the items with the __ beneath the names
+https://www.digminecraft.com/lists/enchantment_list_pc.php 
+<ENCHANT_NAME>: WEIGHT, higher means more likely to occur, no value = weight of 1
+
 ### helmet-enchants-include
 default: list https://www.digminecraft.com/lists/enchantment_list_pc.php (make sure to use the items with the __ beneath the names)
 
@@ -293,6 +298,10 @@ default: list https://www.digminecraft.com/lists/enchantment_list_pc.php (make s
 Enchants that have a chance of being added to the bow
 
 ### difficulties
+the name of the difficulties needs to be EXACTLY the same as in the first general difficulty list (e.g. ExtreMe difficulty needs to be exactly the same here or it won't work)
+
+
+
 #### max-enchants
 default: number
 
