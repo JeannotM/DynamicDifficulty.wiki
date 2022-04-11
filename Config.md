@@ -119,6 +119,12 @@ default: true
 
 if enabled, will calculate the exact value between 2 difficulties. E.g. easy (0 Affinity required) has 60% chance to hunger, normal has 80% (400 Affinity required). If the user has 200 Affinity and exact-percentage is enabled, the user has a 70% chance to hunger
 
+So if calculate-exact-percentage is disabled the damage chart will look something like this:
+![calculate-exact-percentage-disabled.jpg](https://github.com/JeannotM/DynamicDifficulty/blob/main/docs/calculate-exact-percentage-disabled.jpeg?raw=true "Disabled")
+
+And if it's enabled it will look like this:
+![calculate-exact-percentage-enabled.jpg](https://github.com/JeannotM/DynamicDifficulty/blob/main/docs/calculate-exact-percentage-enabled.jpeg?raw=true "Enabled")
+
 ## plugin-support
 ### allow-papi
 default: false
